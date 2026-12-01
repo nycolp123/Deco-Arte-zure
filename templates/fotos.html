@@ -7,7 +7,7 @@
     <meta name="description" content="Deco Arte Zure: decoraciones especiales para cumpleaños, matrimonios, quince años y momentos inolvidables.">
     <title>Deco Arte Zure | Creamos momentos inolvidables</title>
 
-    <link rel="stylesheet"href="{{ url_for('static', filename='CSS/inicionuevo.css') }}">
+    <link rel="stylesheet"href="{{ url_for('static', filename='CSS/estilos.css') }}">
 </head>
 
 <body class="pagina-inicio">
@@ -48,28 +48,20 @@
         <span></span>
     </button>
 
-    <nav class="menu-inicio"
-         id="menuPrincipal"
-         aria-label="Navegación principal">
 
-        <a class="activo"
-           href="{{ url_for('inicio') }}"
-           aria-current="page">
-            Inicio
-        </a>
+<nav class="menu-inicio"
+     id="menuPrincipal"
+     aria-label="Navegación principal">
 
-        <a href="{{ url_for('miempresa') }}">Mi empresa</a>
+    <a href="{{ url_for('inicio') }}">Inicio</a>
+    <a href="{{ url_for('experiencias') }}">Experiencias</a>
+    <a href="{{ url_for('decoraciones') }}">Decoraciones</a>
+    <a href="{{ url_for('boutique') }}">Boutique</a>
+    <a href="{{ url_for('desayunos') }}">Desayunos</a>
+    <a href="{{ url_for('contacto') }}">Contacto</a>
 
-        <a href="{{ url_for('servicios') }}">Servicios</a>
+</nav>
 
-        <a class="enlace-diseno"
-           href="{{ url_for('diseno') }}">
-            Diseña tu decoración <span>✧</span>
-        </a>
-
-        <a href="{{ url_for('contacto') }}">Contacto</a>
-
-    </nav>
 
 </header>
 
