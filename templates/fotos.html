@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#103b61">
+    <meta name="description" content="Deco Arte Zure: decoraciones especiales para cumpleaños, matrimonios, quince años y momentos inolvidables.">
+    <title>Deco Arte Zure | Creamos momentos inolvidables</title>
+
+    <link rel="stylesheet"href="{{ url_for('static', filename='CSS/inicionuevo.css') }}">
+</head>
+
+<body class="pagina-inicio">
+
+<header class="encabezado-inicio">
+
+    <div class="franja-marca">
+        <img
+            src="{{ url_for('static', filename='IMG/FONDO AZUL.avif') }}"
+            alt=""
+            class="fondo-marca"
+        >
+
+        <a href="{{ url_for('inicio') }}"
+           class="marca-logo"
+           aria-label="Ir al inicio de Deco Arte Zure">
+
+            <img
+                src="{{ url_for('static', filename='IMG/LOGO_VERDADERO-removebg-preview.png') }}"
+                alt="Logo de Deco Arte Zure"
+            >
+        </a>
+
+        <span class="destello destello-uno" aria-hidden="true">✦</span>
+        <span class="destello destello-dos" aria-hidden="true">✧</span>
+    </div>
+
+    <button
+        class="boton-menu-movil"
+        id="botonMenuMovil"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-controls="menuPrincipal"
+        aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav class="menu-inicio"
+         id="menuPrincipal"
+         aria-label="Navegación principal">
+
+        <a class="activo"
+           href="{{ url_for('inicio') }}"
+           aria-current="page">
+            Inicio
+        </a>
+
+        <a href="{{ url_for('miempresa') }}">Mi empresa</a>
+
+        <a href="{{ url_for('servicios') }}">Servicios</a>
+
+        <a class="enlace-diseno"
+           href="{{ url_for('diseno') }}">
+            Diseña tu decoración <span>✧</span>
+        </a>
+
+        <a href="{{ url_for('contacto') }}">Contacto</a>
+
+    </nav>
+
+</header>
+
+    <div id="inicio_galeria"></div>
+
+    <div class="menu_fotos">
+
+        <a href="#quince">15 AÑOS</a>
+        <a href="#matrimonios">MATRIMONIOS</a>
+        <a href="#otros">OTROS EVENTOS</a>
+        <a href="#bailes">BAILES</a>
+        <a href="#catering">CATERING</a>
+
+    </div>
+
+    <h1 class="titulo_fotos">GALERÍA DE FOTOS</h1>
+
+    <h2 class="titulo_evento" id="quince">15 AÑOS</h2>
+    <div class="galeria">
+            <img src="{{ url_for('static', filename='IMG/15años1.jpeg') }}" alt="Decoración de 15 años 1" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años2.jpeg') }}" alt="Decoración de 15 años 2" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años3.jpeg') }}" alt="Decoración de 15 años 3" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años4.jpeg') }}" alt="Decoración de 15 años 4" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años5.jpeg') }}" alt="Decoración de 15 años 5" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años6.jpeg') }}" alt="Decoración de 15 años 6" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años7.jpeg') }}" alt="Decoración de 15 años 7" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/15años8.jpeg') }}" alt="Decoración de 15 años 8" onclick="mostrarFoto(this)">
+    </div>
+    <div class="volver">
+
+        <a href="#inicio_galeria">↑ VOLVER ARRIBA</a>
+
+    </div>
+
+    <h2 class="titulo_evento" id="matrimonios">MATRIMONIOS</h2>
+
+    <div class="galeria">
+        <img src="{{ url_for('static', filename='IMG/boda1.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda2.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda3.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda4.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda5.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda6.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda7.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda8.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda9.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda10.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda11.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda12.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda13.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda14.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda15.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda16.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda17.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        <img src="{{ url_for('static', filename='IMG/boda18.jpeg') }}" alt="Decoración de matrimonio" onclick="mostrarFoto(this)">
+        
+        <video controls>
+            <source src="{{ url_for('static', filename='IMG/videoboda1.mp4') }}" type="video/mp4">
+        </video>
+      <!-- <iframe width="360" height="215" src="https://www.youtube.com/embed/Q36czZQx3Nw?si=0wf3lOTTPkX8nORW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>-->
+        
+    </div>
+    <div class="volver">
+
+        <a href="#inicio_galeria">↑ VOLVER ARRIBA</a>
+
+    </div>
+
+    <h2 class="titulo_evento" id="otros">OTROS EVENTOS</h2>
+    <div class="galeria">
+       <img src="{{ url_for('static', filename='IMG/otroeve​nto1.jpeg') }}" alt="Decoración de otro evento 1" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento2.jpeg') }}" alt="Decoración de otro evento 2" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento3.jpeg') }}" alt="Decoración de otro evento 3" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento4.jpeg') }}" alt="Decoración de otro evento 4" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento5.jpeg') }}" alt="Decoración de otro evento 5" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento6.jpeg') }}" alt="Decoración de otro evento 6" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento7.jpeg') }}" alt="Decoración de otro evento 7" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/otroevento8.jpeg') }}" alt="Decoración de otro evento 8" onclick="mostrarFoto(this)">
+
+    </div>
+    <div class="volver">
+
+        <a href="#inicio_galeria">↑ VOLVER ARRIBA</a>
+
+    </div>
+
+    <h2 class="titulo_evento" id="bailes">BAILES</h2>
+
+    <div class="galeria">
+
+        <img src="{{ url_for('static', filename='IMG/baile1.jpeg') }}" alt="Decoración de baile 1" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/baile2.jpeg') }}" alt="Decoración de baile 2" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/baile3.jpeg') }}" alt="Decoración de baile 3" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/baile4.jpeg') }}" alt="Decoración de baile 4" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/baile5.jpeg') }}" alt="Decoración de baile 5" onclick="mostrarFoto(this)">
+
+</div>
+        
+    </div>
+    <div class="volver">
+
+        <a href="#inicio_galeria">↑ VOLVER ARRIBA</a>
+
+    </div>
+    <h2 class="titulo_evento" id="catering">CATERING</h2>
+
+    <div class="galeria">
+        <img src="{{ url_for('static', filename='IMG/catering1.jpeg') }}" alt="Servicio de catering 1" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/catering2.jpeg') }}" alt="Servicio de catering 2" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/catering3.jpeg') }}" alt="Servicio de catering 3" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/catering4.jpeg') }}" alt="Servicio de catering 4" onclick="mostrarFoto(this)">
+    <img src="{{ url_for('static', filename='IMG/catering5.jpeg') }}" alt="Servicio de catering 5" onclick="mostrarFoto(this)">
+    </div>
+    <div class="volver">
+
+        <a href="#inicio_galeria">↑ VOLVER ARRIBA</a>
+
+    </div>
+    <div class="foto_grande" id="fotoGrande">
+
+        <span onclick="cerrarFoto()">X</span>
+
+        <img id="imagenGrande">
+
+    </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const boton = document.getElementById("botonMenuMovil");
+    const menu = document.getElementById("menuPrincipal");
+
+    if (!boton || !menu) {
+        console.error("No se encontró el botón o el menú.");
+        return;
+    }
+
+    boton.addEventListener("click", function () {
+        menu.classList.toggle("menu-abierto");
+
+        const abierto = menu.classList.contains("menu-abierto");
+
+        boton.setAttribute("aria-expanded", abierto ? "true" : "false");
+        boton.setAttribute(
+            "aria-label",
+            abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación"
+        );
+    });
+
+    menu.querySelectorAll("a").forEach(function (enlace) {
+        enlace.addEventListener("click", function () {
+            menu.classList.remove("menu-abierto");
+            boton.setAttribute("aria-expanded", "false");
+            boton.setAttribute("aria-label", "Abrir menú de navegación");
+        });
+    });
+});
+</script>
+
+    <script src="{{ url_for('static', filename='JS/scrip.js') }}"></script>
+</body>
+
+</html>

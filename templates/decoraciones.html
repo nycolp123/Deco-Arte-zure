@@ -29,7 +29,7 @@
         </div>
 
         <div>
-          <img src="{{ url_for('static', filename='img/imagenderegalos.jpeg') }}" alt="quince"> 
+          <img src="{{ url_for('static', filename='img/quince.jpeg') }}" alt="quince"> 
             <h3>Quince años</h3>
         </div>
 
@@ -48,6 +48,10 @@
     <a class="boton boton-oscuro" href="{{ url_for('contacto') }}">
         Solicitar cotización ↗
     </a>
+    <div class="ver_fotos">
+            <a href="{{ url_for('fotos') }}">VER FOTOS</a>
+        </div>
 </section>
+ 
 
 {% endblock %}
