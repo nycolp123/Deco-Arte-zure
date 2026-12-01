@@ -17,6 +17,9 @@ def experiencias():
 def decoraciones():
     return render_template("decoraciones.html")
 
+@app.route('/fotos')
+def fotos():
+    return render_template('fotos.html')
 
 @app.route("/boutique")
 def boutique():
